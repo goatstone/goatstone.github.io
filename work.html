@@ -150,12 +150,29 @@
         alt="Screenshot of View GIBS showing NASA satellite imagery of Earth">
     </article>
 
-    <h2 class="group">Data visualization and maps</h2>
     <article>
-      <h3>react-d3</h3>
-      <p>Techniques for using React, TypeScript and D3.js together.</p>
-      <p><a href="https://github.com/goatstone/react-d3" target="_blank" rel="noopener">Source on GitHub</a></p>
+      <h2>D3 Strategy</h2>
+      <p>
+        D3 Strategy works out how to use D3.js inside a framework without giving up what makes D3 useful.
+        Each chart is a plain D3 module that owns its own DOM, so code from the D3 documentation carries over unchanged,
+        and data joins and transitions work as D3 intends.
+      </p>
+      <p>
+        Every chart follows one small contract, with update, resize and destroy, and a shared test suite checks each chart against it.
+        React hosts the charts through a thin adapter, and nothing in a chart depends on React.
+        The demo shows a histogram, line, bar, pie, time series and force graph, with animated data and three sizes.
+        Built with TypeScript, D3.js, React and Vite.
+      </p>
+      <p>
+        <a href="https://goatstone.com/d3-strategy/" target="_blank" rel="noopener">Launch D3 Strategy</a>
+        &middot;
+        <a href="https://github.com/goatstone/d3-strategy" target="_blank" rel="noopener">Source on GitHub</a>
+      </p>
+      <img src="images/d3-strategy-screen-shot.webp" width="600" height="282" loading="lazy"
+        alt="Screenshot of D3 Strategy: a force graph of D3 modules beside chart type, data and size controls">
     </article>
+
+    <h2 class="group">Data visualization and maps</h2>
     <article>
       <h3>d3-geo-react-color</h3>
       <p>D3 Geo rendering a globe image, with React controls.</p>
@@ -170,11 +187,6 @@
       <h3>data-look</h3>
       <p>A pattern for displaying data with RxJS and React.</p>
       <p><a href="https://github.com/JoseHerminioCollas/data-look" target="_blank" rel="noopener">Source on GitHub</a></p>
-    </article>
-    <article>
-      <h3>d3-frame</h3>
-      <p>Methods for using the D3 visualization library inside a framework.</p>
-      <p><a href="https://github.com/goatstone/d3-frame" target="_blank" rel="noopener">Source on GitHub</a></p>
     </article>
     <h2 class="group">Devices, IoT and experiments</h2>
     <article>
